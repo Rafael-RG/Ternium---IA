@@ -33,7 +33,7 @@ export interface KPI {
 export interface AIMessage {
   role: "user" | "assistant";
   content: string;
-  type?: "filter" | "answer" | "export";
+  type?: "filter" | "answer" | "export" | "columns";
 }
 
 export type GondolaColumnKey =
